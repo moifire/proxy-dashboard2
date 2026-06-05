@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "proxy-dashboard2",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-04",
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "proxy_dashboard",
+      "database_id": "df54fbc3-05d5-47fd-974d-2d7dc1d005f1",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
